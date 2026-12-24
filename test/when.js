@@ -10,8 +10,9 @@ test('npm validation logic (inquirer `when` function)', async t => {
 
   t.before(async t => {
     t.mock.module('npm-name', {
-      defaultExport: name =>
-        npmNameError instanceof Error ? Promise.reject(npmNameError) : Promise.resolve(name === 'yo')
+      exports: {
+        default: name => (npmNameError instanceof Error ? Promise.reject(npmNameError) : Promise.resolve(name === 'yo'))
+      }
     });
     askName2 = (await import('../lib/index.js')).default;
   });
