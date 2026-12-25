@@ -1,5 +1,5 @@
 {
-  "name": "inquirer-npm-name",
+  "name": "@pirxpilot/inquirer-npm-name",
   "version": "4.0.0",
   "description": "Helper function using inquirer to validate a value provided in a prompt does not exist as an npm package.",
   "homepage": "",
@@ -22,7 +22,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SBoudrias/inquirer-npm-name.git"
+    "url": "git+https://github.com/pirxpilot/inquirer-npm-name.git"
   },
   "scripts": {
     "test": "make check"

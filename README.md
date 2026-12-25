@@ -1,6 +1,5 @@
 [![NPM version][npm-image]][npm-url]
 [![Build Status][build-image]][build-url]
-[![Dependency Status][deps-image]][deps-url]
 
 # inquirer-npm-name
 
@@ -81,11 +80,8 @@ MIT © [Simon Boudrias](http://twitter.com/vaxilart)
 
 [validate-npm-package-name]: https://npmjs.org/package/validate-npm-package-name
 
-[npm-image]: https://img.shields.io/npm/v/inquirer-npm-name
-[npm-url]: https://npmjs.org/package/inquirer-npm-name
+[npm-image]: https://img.shields.io/npm/v/@pirxpilot/inquirer-npm-name
+[npm-url]: https://npmjs.org/package/@pirxpilot/inquirer-npm-name
 
 [build-url]: https://github.com/pirxpilot/inquirer-npm-name/actions/workflows/check.yaml
 [build-image]: https://img.shields.io/github/actions/workflow/status/pirxpilot/inquirer-npm-name/check.yaml?branch=main
-
-[deps-image]: https://img.shields.io/librariesio/release/npm/inquirer-npm-name
-[deps-url]: https://libraries.io/npm/inquirer-npm-name
